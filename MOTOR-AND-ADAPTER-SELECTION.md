@@ -1,5 +1,4 @@
 # 7.1 MOTOR SIZING CALCULATIONS
-###  X AXIS MOTOR CALCULATION
 # Motor Torque Calculations (0.066 kg Load)
 
 ## Assumptions
@@ -24,7 +23,7 @@ F = m × g = 0.066 × 9.81 = 0.647 N
 
 ---
 
-# X-AXIS CALCULATION
+##  X-AXIS CALCULATION
 
 **Friction Force:**
 
@@ -46,7 +45,7 @@ Required torque for X-axis = 0.504 N-mm
 
 ---
 
-# Y-AXIS CALCULATION
+##  Y-AXIS CALCULATION
 
 Same load and same method as X-axis:
 
@@ -58,7 +57,7 @@ Required torque for Y-axis = 0.504 N-mm
 
 ---
 
-# Z-AXIS CALCULATION (Lifting Case)
+##  Z-AXIS CALCULATION (Lifting Case)
 
 Here the motor must lift the full weight directly.
 
@@ -97,7 +96,7 @@ Required torque for Z-axis = 2.59 N-cm (25.9 N-mm)
 For a 0.066 kg load, a single 30 RPM geared DC motor is sufficient for all three axes. The highest torque requirement occurs in the Z-axis at 2.59 N-cm.
 
 
-###  ADAPTER SELECTION:
+# 7.2 ADAPTER SELECTION:
 ADAPTER SELECTION:
 POWER VALUE = 12 × 1 × 1.2 = 14.4 W
 
